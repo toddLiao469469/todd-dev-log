@@ -57,7 +57,7 @@ tags: ["開箱"]
 
 這次最有感的功能就是可以使用彈出或者分割視窗，在有這些功能後在手遊自動戰鬥的同時能夠做其他事情了！
 
-![](https://assets.toddliao.dev/52aa8d49c73741bcb516286d72261d93.jpg)
+![](https://assets.toddliao.dev/52aa8d49c73741bcb516286d72261d93.webp)
 
 ### Samsung wallet 很方便
 
@@ -71,7 +71,7 @@ Good Lock 是三星提供的一個客製化工具，雖然有一點複雜但我�
 
 我其中最推薦一定要安裝的軟體就是它，可以讓手機的操控變得超級方便，像是截圖或者上一頁之類的功能就只要滑一下就可以觸發，真的很讚。
 
-![](https://assets.toddliao.dev/32ce46dbfdec410aae6c1feb1ad0d4bf.jpg)
+![](https://assets.toddliao.dev/32ce46dbfdec410aae6c1feb1ad0d4bf.webp)
 
 #### NotiStar
 
@@ -79,7 +79,7 @@ Good Lock 是三星提供的一個客製化工具，雖然有一點複雜但我�
 
 而 NotiStar 主要就是可以記錄收到的各種通知，即使已經被收回了只要曾經有過通知都能在這裡看到。
 
-![](https://assets.toddliao.dev/cf94a42dea474ba69d928d7ab997a6d1.jpg)
+![](https://assets.toddliao.dev/cf94a42dea474ba69d928d7ab997a6d1.webp)
 
 ### Home Up
 
@@ -89,13 +89,13 @@ Good Lock 是三星提供的一個客製化工具，雖然有一點複雜但我�
 
 我主要只是為了新增截圖的刪除鍵而已 XD，因為偶爾會不小心觸發截圖的手勢，這時候不用點開來刪除了。
 
-![](https://assets.toddliao.dev/d71f952a6a7e4835871aea6934c59376.jpg)
+![](https://assets.toddliao.dev/d71f952a6a7e4835871aea6934c59376.webp)
 
 ### AI 應用
 
 因為 iPhone 14 pro 無法使用 Apple intelligence 所以無法跟 iOS 的體驗比較，所以這也是我第一次在手機上用 AI 功能，目前比較常用到的就是畫圈搜尋跟智慧選取，通常會用在以圖搜圖或者複製文字的場景。
 
-![](https://assets.toddliao.dev/d8d584b38d0f4c7ea52696a2e50cc9a6.jpg)
+![](https://assets.toddliao.dev/d8d584b38d0f4c7ea52696a2e50cc9a6.webp)
 
 ### 困擾的點
 
