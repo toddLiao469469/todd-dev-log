@@ -34,7 +34,7 @@ const ogOptions: SatoriOptions = {
 	],
 };
 
-const markup = (title: string, published: Date, description?: string, category?: string, tags?: string[]) =>
+const markup = (title: string, published: Date, description?: string, category?: string | null, tags?: string[]) =>
   /* Satori uses tailwind! Create or view a desing using https://og-playground.vercel.app/ */
 	html`
   <div tw="flex flex-col w-full h-full bg-zinc-900">
@@ -82,7 +82,7 @@ async function getOpenGraphData() {
         const svg = await satori(markup(title, published, description, category, tags), ogOptions);
         const png = new Resvg(svg).render().asPng();
 
-        return new Response(png, {
+        return new Response(new Uint8Array(png), {
           headers: {
             "Content-Type": "image/png",
             "Cache-Control": "public, max-age=31536000, immutable",
