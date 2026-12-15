@@ -1,0 +1,9 @@
+# Old static archive pages were replaced by a single /archive/ page with query filters
+# (upstream Fuwari #469). Keep old tag/category links working.
+# First match wins, so the uncategorized rules must stay above the generic category rules.
+/archive/category/uncategorized/  /archive/?uncategorized=true  301
+/archive/category/uncategorized   /archive/?uncategorized=true  301
+/archive/category/:category/      /archive/?category=:category  301
+/archive/category/:category       /archive/?category=:category  301
+/archive/tag/:tag/                /archive/?tag=:tag            301
+/archive/tag/:tag                 /archive/?tag=:tag            301
