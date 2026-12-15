@@ -117,5 +117,53 @@
         overflow-x: auto;
         margin: 1em 0;
     }
-    
+
+    /* A single Markdown image (`![](...)`): keep portrait photos within the screen height */
+    p > img:not([class]) {
+        width: auto;
+        max-height: 80vh;
+        margin-inline: auto;
+    }
+
+    /*
+     * :::gallery — justified rows: every photo in a row has the same height and keeps its
+     * own aspect ratio (--ratio, set at build time), so nothing is cropped.
+     */
+    .image-gallery {
+        /* 9rem on phones, growing with the viewport up to 14rem on desktop */
+        --gallery-row-height: clamp(9rem, 22vw, 14rem);
+        /*
+         * How much taller than --gallery-row-height a row may grow to fill the width.
+         * 1.8 is enough for every full row to fill; only a short last row hits the cap,
+         * which keeps it from blowing up and centers it instead.
+         * Phones fit only 1-2 photos per row, so let those rows fill the width.
+         */
+        --gallery-max-grow: 1.8;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 0.5rem;
+        margin-block: 1.5rem;
+
+        @media (max-width: 640px) {
+            --gallery-max-grow: 2;
+        }
+    }
+
+    .image-gallery-item {
+        flex-grow: var(--ratio);
+        flex-basis: calc(var(--ratio) * var(--gallery-row-height));
+        max-width: min(100%, calc(var(--ratio) * var(--gallery-row-height) * var(--gallery-max-grow)));
+        min-width: 0;
+        aspect-ratio: var(--ratio);
+    }
+
+    .image-gallery-item > img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        margin: 0;
+        /* Same result as cover when --ratio is right; never crops if a size lookup failed */
+        object-fit: contain;
+    }
 }
